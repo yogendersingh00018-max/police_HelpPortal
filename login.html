@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Department Login - Police Help Portal</title>
+  
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo-container">
+        <img src="images/police-logo.png" alt="Police Help Portal Emblem" class="logo-img">
+        <span class="logo-text">POLICE <span>PORTAL</span></span>
+      </a>
+      <a href="index.html" class="btn-login-nav" style="background: rgba(255,255,255,0.15);">
+        <i class="fa-solid fa-house"></i> Return Home
+      </a>
+    </div>
+  </header>
+
+  <!-- Login Form Wrapper -->
+  <div class="login-wrapper">
+    <div class="login-card fade-in appear">
+      <div class="login-header">
+        <img src="images/police-logo.png" alt="Police Emblem">
+        <h2>Official Login</h2>
+        <p>Enter your credentials to access the portal dashboard</p>
+      </div>
+
+      <!-- Login Form -->
+      <form id="loginForm">
+        <!-- Username Field -->
+        <div class="form-group" style="text-align: left;">
+          <label for="username"><i class="fa-solid fa-user-shield"></i> Username</label>
+          <input type="text" id="username" class="form-control" placeholder="Enter username / badge ID" required>
+        </div>
+
+        <!-- Password Field -->
+        <div class="form-group" style="text-align: left;">
+          <label for="password"><i class="fa-solid fa-lock"></i> Password</label>
+          <input type="password" id="password" class="form-control" placeholder="Enter password" required>
+        </div>
+
+        <!-- Remember Me Checkbox -->
+        <div class="remember-me-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="rememberMe">
+            <span>Remember Me</span>
+          </label>
+          <a href="#" style="color: var(--accent-blue); text-decoration: none;" onclick="alert('Please contact your administrator to reset your password.'); return false;">Forgot Password?</a>
+        </div>
+
+        <!-- Login Button -->
+        <button type="submit" class="btn btn-primary btn-block">
+          <i class="fa-solid fa-right-to-bracket"></i> Login
+        </button>
+      </form>
+
+      <!-- Back to Home Link -->
+      <a href="index.html" class="back-to-home">
+        <i class="fa-solid fa-arrow-left"></i> Back to Main Portal
+      </a>
+    </div>
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

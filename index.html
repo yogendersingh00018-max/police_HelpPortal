@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Police Help Portal - Your Safety, Our Priority</title>
+  
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for modern icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ====================================================================
+       1. NAVIGATION BAR
+       ==================================================================== -->
+  <header class="navbar">
+    <div class="container">
+      <!-- Logo Branding -->
+      <a href="index.html" class="logo-container">
+        <img src="images/police-logo.png" alt="Police Help Portal Emblem" class="logo-img">
+        <span class="logo-text">POLICE <span>PORTAL</span></span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#report-crime" class="nav-link">Report Crime</a></li>
+          <li><a href="#emergency" class="nav-link">Emergency</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="login.html" class="btn-login-nav">Login</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger Button for Mobile -->
+      <div class="hamburger" id="hamburger" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====================================================================
+       2. HERO SECTION
+       ==================================================================== -->
+  <section class="hero" id="home">
+    <div class="hero-content fade-in">
+      <div class="badge-tag">
+        <i class="fa-solid fa-shield-halved"></i> 24/7 Official Protection & Assistance
+      </div>
+      <h1>Welcome to Police Help Portal – Your Safety, Our Priority.</h1>
+      <p>Instant access to emergency response services, online crime reporting, and quick citizen assistance.</p>
+      <div class="hero-buttons">
+        <a href="#report-crime" class="btn btn-primary">
+          <i class="fa-solid fa-file-shield"></i> Report a Crime
+        </a>
+        <a href="#emergency" class="btn btn-secondary">
+          <i class="fa-solid fa-phone-volume"></i> Emergency Services
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       3. FEATURE CARDS SECTION
+       ==================================================================== -->
+  <section class="features-section">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Our Core Services</h2>
+        <p>Fast, reliable, and accessible public safety services at your fingertips</p>
+      </div>
+
+      <div class="cards-grid">
+        <!-- Feature Card 1: Report Crime -->
+        <div class="card fade-in">
+          <div class="card-icon">
+            <i class="fa-solid fa-clipboard-list"></i>
+          </div>
+          <h3>Report Crime</h3>
+          <p>Submit incident details and non-emergency crime reports securely online without visiting the station.</p>
+          <a href="#report-crime" class="card-link">File Report <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Feature Card 2: Emergency Services -->
+        <div class="card fade-in">
+          <div class="card-icon">
+            <i class="fa-solid fa-truck-medical"></i>
+          </div>
+          <h3>Emergency Services</h3>
+          <p>Direct speed-dial access to police control rooms, fire fighters, ambulances, and women helplines.</p>
+          <a href="#emergency" class="card-link">View Contacts <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <!-- Feature Card 3: Track Complaint -->
+        <div class="card fade-in">
+          <div class="card-icon">
+            <i class="fa-solid fa-magnifying-glass-location"></i>
+          </div>
+          <h3>Track Complaint</h3>
+          <p>Check the live status of your previously registered complaints and officer investigation updates.</p>
+          <a href="#contact" class="card-link">Track Status <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       4. REPORT CRIME SECTION
+       ==================================================================== -->
+  <section class="report-section" id="report-crime">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Report a Crime</h2>
+        <p>Fill out the form below to register a formal complaint with the law enforcement department</p>
+      </div>
+
+      <div class="form-wrapper fade-in">
+        <form id="crimeForm">
+          <!-- Full Name -->
+          <div class="form-group">
+            <label for="fullName"><i class="fa-solid fa-user"></i> Full Name *</label>
+            <input type="text" id="fullName" class="form-control" placeholder="Enter your full name" required>
+          </div>
+
+          <!-- Mobile Number -->
+          <div class="form-group">
+            <label for="mobileNumber"><i class="fa-solid fa-phone"></i> Mobile Number *</label>
+            <input type="tel" id="mobileNumber" class="form-control" placeholder="Enter 10-digit mobile number" required>
+          </div>
+
+          <!-- Email -->
+          <div class="form-group">
+            <label for="email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+            <input type="email" id="email" class="form-control" placeholder="name@example.com">
+          </div>
+
+          <!-- Crime Type (Dropdown) -->
+          <div class="form-group">
+            <label for="crimeType"><i class="fa-solid fa-tag"></i> Crime Type *</label>
+            <select id="crimeType" class="form-control" required>
+              <option value="" disabled selected>Select Category</option>
+              <option value="Theft / Burglary">Theft / Burglary</option>
+              <option value="Cyber Crime / Online Fraud">Cyber Crime / Online Fraud</option>
+              <option value="Assault / Violence">Assault / Violence</option>
+              <option value="Traffic Incident">Traffic Incident</option>
+              <option value="Harassment">Harassment</option>
+              <option value="Other Crime">Other Crime</option>
+            </select>
+          </div>
+
+          <!-- Description -->
+          <div class="form-group">
+            <label for="description"><i class="fa-solid fa-align-left"></i> Description of Incident</label>
+            <textarea id="description" class="form-control" placeholder="Provide detailed information regarding the date, time, location, and nature of the incident..." required></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="btn btn-primary btn-block">
+            <i class="fa-solid fa-paper-plane"></i> Submit Complaint
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       5. EMERGENCY SECTION
+       ==================================================================== -->
+  <section class="emergency-section" id="emergency">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Emergency Hotlines</h2>
+        <p>Immediate assistance numbers available 24 hours a day, 7 days a week</p>
+      </div>
+
+      <div class="emergency-grid">
+        <!-- Emergency Card 1: Police -->
+        <div class="emergency-card fade-in">
+          <div class="emergency-icon-wrap">
+            <img src="images/emergency-icons/police.svg" alt="Police Icon">
+          </div>
+          <h3>Police Control Room</h3>
+          <div class="emergency-number">112</div>
+          <button class="btn-call" data-service="Police Control Room" data-number="112">
+            <i class="fa-solid fa-phone"></i> Call Now
+          </button>
+        </div>
+
+        <!-- Emergency Card 2: Ambulance -->
+        <div class="emergency-card fade-in">
+          <div class="emergency-icon-wrap">
+            <img src="images/emergency-icons/ambulance.svg" alt="Ambulance Icon">
+          </div>
+          <h3>Ambulance Service</h3>
+          <div class="emergency-number">108</div>
+          <button class="btn-call" data-service="Medical Ambulance" data-number="108">
+            <i class="fa-solid fa-phone"></i> Call Now
+          </button>
+        </div>
+
+        <!-- Emergency Card 3: Fire Brigade -->
+        <div class="emergency-card fade-in">
+          <div class="emergency-icon-wrap">
+            <img src="images/emergency-icons/fire.svg" alt="Fire Brigade Icon">
+          </div>
+          <h3>Fire Brigade</h3>
+          <div class="emergency-number">101</div>
+          <button class="btn-call" data-service="Fire Rescue Brigade" data-number="101">
+            <i class="fa-solid fa-phone"></i> Call Now
+          </button>
+        </div>
+
+        <!-- Emergency Card 4: Women Helpline -->
+        <div class="emergency-card fade-in">
+          <div class="emergency-icon-wrap">
+            <img src="images/emergency-icons/helpline.svg" alt="Women Helpline Icon">
+          </div>
+          <h3>Women Helpline</h3>
+          <div class="emergency-number">1091</div>
+          <button class="btn-call" data-service="Women Safety Helpline" data-number="1091">
+            <i class="fa-solid fa-phone"></i> Call Now
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       6. CONTACT SECTION
+       ==================================================================== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Contact Us</h2>
+        <p>Reach out to your local police station headquarters or send us an inquiry</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Station Details Box -->
+        <div class="contact-info fade-in">
+          <div>
+            <h3>Headquarters Info</h3>
+            
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="info-text">
+                <h4>Police Station Address</h4>
+                <p>Central Police Headquarters, 100 Safety Avenue, Metropolitan District</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="info-text">
+                <h4>Phone Number</h4>
+                <p>+1 (800) 555-0199 / +1 (800) 555-0100</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="info-text">
+                <h4>Official Email</h4>
+                <p>contact@policehelpportal.gov</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 30px;">
+            <p style="font-size: 0.88rem; color: #94a3b8;"><i class="fa-solid fa-clock"></i> Operational Hours: 24 Hours / 365 Days</p>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-card fade-in">
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" class="form-control" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Your Email</label>
+              <input type="email" id="contactEmail" class="form-control" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Your Message</label>
+              <textarea id="contactMessage" class="form-control" placeholder="Write your inquiry or question..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       7. FOOTER
+       ==================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand & Description -->
+        <div class="footer-brand">
+          <div class="logo-container">
+            <img src="images/police-logo.png" alt="Police Logo" class="logo-img">
+            <span class="logo-text">POLICE <span>PORTAL</span></span>
+          </div>
+          <p>Dedicated to maintaining public peace, protecting lives and property, and serving the community with integrity and honor.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#report-crime">Report Crime</a></li>
+            <li><a href="#emergency">Emergency Services</a></li>
+            <li><a href="#contact">Contact Support</a></li>
+            <li><a href="login.html">Department Login</a></li>
+          </ul>
+        </div>
+
+        <!-- Social Media Icons -->
+        <div class="footer-col">
+          <h4>Follow Us</h4>
+          <p style="font-size: 0.88rem; margin-bottom: 10px;">Stay updated on safety alerts:</p>
+          <div class="social-icons">
+            <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright Notice -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Police Help Portal. All Rights Reserved. Designed for Public Safety.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
